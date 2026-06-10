@@ -64,6 +64,8 @@ def load_caregivers(file_path: str = "inputs/caregivers.json") -> list[Caregiver
             max_hours=caregiver_data["max_hours"],
             availability=availability_list,
             skills=caregiver_data["skills"],
+            hours=0,
+            tasks=[],
         )
         caregivers.append(caregiver)
 

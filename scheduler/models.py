@@ -1,6 +1,6 @@
 """Data models for Bloom Care OR Take-home Test."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, time
 
 
@@ -55,6 +55,11 @@ class Availability:
 
         # Both start and end times must be within availability window
         return self.start <= visit_start_time and visit_end_time <= self.end
+    
+    def duration_minutes(self) -> int:
+        start_dt = datetime.combine(datetime.min, self.start)
+        end_dt = datetime.combine(datetime.min, self.end)
+        return int((end_dt - start_dt).total_seconds() // 60)
 
 
 @dataclass
@@ -66,6 +71,8 @@ class Caregiver:
     max_hours: int
     availability: list[Availability]
     skills: list[str]
+    hours: int = 0
+    tasks: list[Visit] = field(default_factory=list)
 
 
 @dataclass
@@ -74,3 +81,5 @@ class Assignment:
 
     visit_id: str
     caregiver_id: str
+
+    
