@@ -2,7 +2,7 @@
 
 from .evaluator import display_caregiver_schedules, evaluate
 from .parser import load_caregivers, load_visits
-from .solver import solve
+from .solver import solve_choix_tri, solve_first, solve_matching
 
 
 def main() -> None:
@@ -15,7 +15,8 @@ def main() -> None:
 
     # Solve the scheduling problem
     print("\nSolving scheduling problem...")
-    assignments = solve(visits, caregivers)
+    assignments = solve_matching(visits, caregivers)
+    #assignments = solve_choix_tri(visits, caregivers, group_visits_neighborhood)
 
     print(f"Generated {len(assignments)} assignments")
 

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "V1",
+    "start": "2025-06-23 08:00",
+    "end": "2025-06-23 11:00",
+    "customer": "Marie-Anne",
+    "required_skill": "hygiene",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V2",
+    "start": "2025-06-23 11:00",
+    "end": "2025-06-23 13:00",
+    "customer": "Marie-Anne",
+    "required_skill": "hygiene",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V3",
+    "start": "2025-06-23 09:00",
+    "end": "2025-06-23 12:00",
+    "customer": "Paulette",
+    "required_skill": "cooking",
+    "neighborhood": "Nord"
+  },
+  {
+    "id": "V4",
+    "start": "2025-06-23 14:00",
+    "end": "2025-06-23 17:00",
+    "customer": "Paulette",
+    "required_skill": "driver",
+    "neighborhood": "Nord"
+  },
+  {
+    "id": "V5",
+    "start": "2025-06-23 14:00",
+    "end": "2025-06-23 16:00",
+    "customer": "Gérard",
+    "required_skill": "cleaning",
+    "neighborhood": "Sud"
+  },
+  {
+    "id": "V6",
+    "start": "2025-06-24 08:00",
+    "end": "2025-06-24 12:00",
+    "customer": "Marie-Anne",
+    "required_skill": "hygiene",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V7",
+    "start": "2025-06-24 13:00",
+    "end": "2025-06-24 15:00",
+    "customer": "Francine",
+    "required_skill": "alzheim",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V8",
+    "start": "2025-06-24 09:00",
+    "end": "2025-06-24 12:00",
+    "customer": "Paulette",
+    "required_skill": "cooking",
+    "neighborhood": "Nord"
+  },
+  {
+    "id": "V9",
+    "start": "2025-06-24 14:00",
+    "end": "2025-06-24 16:00",
+    "customer": "Pauline",
+    "required_skill": "cleaning",
+    "neighborhood": "Nord"
+  },
+  {
+    "id": "V10",
+    "start": "2025-06-24 10:00",
+    "end": "2025-06-24 13:00",
+    "customer": "Gérard",
+    "required_skill": "cleaning",
+    "neighborhood": "Sud"
+  },
+  {
+    "id": "V11",
+    "start": "2025-06-24 14:00",
+    "end": "2025-06-24 17:00",
+    "customer": "Henry",
+    "required_skill": "cooking",
+    "neighborhood": "Sud"
+  },
+  {
+    "id": "V12",
+    "start": "2025-06-25 08:00",
+    "end": "2025-06-25 12:00",
+    "customer": "Marie-Anne",
+    "required_skill": "hygiene",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V13",
+    "start": "2025-06-25 13:00",
+    "end": "2025-06-25 15:00",
+    "customer": "Jean",
+    "required_skill": "driver",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V14",
+    "start": "2025-06-25 14:00",
+    "end": "2025-06-25 18:00",
+    "customer": "Henry",
+    "required_skill": "alzheim",
+    "neighborhood": "Sud"
+  },
+  {
+    "id": "V15",
+    "start": "2025-06-25 15:00",
+    "end": "2025-06-25 18:00",
+    "customer": "Pauline",
+    "required_skill": "driver",
+    "neighborhood": "Nord"
+  },
+  {
+    "id": "V16",
+    "start": "2025-06-26 08:00",
+    "end": "2025-06-26 12:00",
+    "customer": "Pauline",
+    "required_skill": "cleaning",
+    "neighborhood": "Nord"
+  },
+  {
+    "id": "V17",
+    "start": "2025-06-26 13:00",
+    "end": "2025-06-26 16:00",
+    "customer": "Pauline",
+    "required_skill": "driver",
+    "neighborhood": "Nord"
+  },
+  {
+    "id": "V18",
+    "start": "2025-06-26 09:00",
+    "end": "2025-06-26 12:00",
+    "customer": "Marie-Anne",
+    "required_skill": "hygiene",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V19",
+    "start": "2025-06-26 13:00",
+    "end": "2025-06-26 15:00",
+    "customer": "Francine",
+    "required_skill": "alzheim",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V20",
+    "start": "2025-06-26 14:00",
+    "end": "2025-06-26 17:00",
+    "customer": "Lucien",
+    "required_skill": "cleaning",
+    "neighborhood": "Sud"
+  },
+  {
+    "id": "V21",
+    "start": "2025-06-27 09:00",
+    "end": "2025-06-27 12:00",
+    "customer": "Marie-Anne",
+    "required_skill": "hygiene",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V22",
+    "start": "2025-06-27 13:00",
+    "end": "2025-06-27 16:00",
+    "customer": "Francine",
+    "required_skill": "alzheim",
+    "neighborhood": "Centre-ville"
+  },
+  {
+    "id": "V23",
+    "start": "2025-06-27 09:00",
+    "end": "2025-06-27 12:00",
+    "customer": "Pauline",
+    "required_skill": "driver",
+    "neighborhood": "Nord"
+  },
+  {
+    "id": "V24",
+    "start": "2025-06-27 13:00",
+    "end": "2025-06-27 15:00",
+    "customer": "Paulette",
+    "required_skill": "cooking",
+    "neighborhood": "Nord"
+  },
+  {
+    "id": "V25",
+    "start": "2025-06-27 14:00",
+    "end": "2025-06-27 17:00",
+    "customer": "Gérard",
+    "required_skill": "cleaning",
+    "neighborhood": "Sud"
+  }
+]
