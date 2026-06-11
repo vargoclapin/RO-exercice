@@ -3,7 +3,7 @@ from .models import Assignment, Caregiver, Visit
 from .parser import load_visits 
 
 
-def group_visits_neighborhood(visits: list[Visit]) -> list[Visit]:
+def group_visits_neighborhood(visits: list[Visit], listed = False) -> list[Visit]:
     """On trie les visites par quartier pour optimiser le time_travel.
     """
     groups: dict[str, list[Visit]] = defaultdict(list)
@@ -20,7 +20,7 @@ def group_visits_neighborhood(visits: list[Visit]) -> list[Visit]:
     return result
 
 #pour verifier le code
-neighborhood = group_visits_neighborhood(visits = load_visits())
+#neighborhood = group_visits_neighborhood(visits = load_visits(), listed = False)
 #print(neighborhood)
 
 
@@ -43,10 +43,10 @@ def group_visits_customer(visits: list[Visit], listed = False) -> list[Visit]:
 
     return result
 
-customers = group_visits_customer(visits = load_visits(), listed = True)
+#customers = group_visits_customer(visits = load_visits(), listed = True)
 #print(customers)
 
-def group_visits_duration(visits: list[Visit]) -> list[Visit]:
+def group_visits_duration(visits: list[Visit], listed = False) -> list[Visit]:
     """On trie les visites par durée pour s'affranchir de la partie du code de solver qui
      comparait les durées de disponibilité des caregivers.
     """
@@ -56,5 +56,5 @@ def group_visits_duration(visits: list[Visit]) -> list[Visit]:
 
     return sorted_customer
 
-duration = group_visits_duration(visits = load_visits())
+#duration = group_visits_duration(visits = load_visits(), listed = False)
 #print(duration==neighborhood)

@@ -45,7 +45,7 @@ def solve_choix_tri(visits: list[Visit], caregivers: list[Caregiver], f) -> list
         List of Assignment objects representing which caregiver
           is assigned to which visit : lets call it solution
     """
-    visits = f(visits) 
+    visits = f(visits, listed = False) 
     
     solution = []
     for visit in visits:
@@ -117,15 +117,17 @@ def solve_first(visits: list[Visit], caregivers: list[Caregiver]) -> list[Assign
         final_t = min(avail_potential)
         for c,t in potential_caregivers:
             if t == final_t:
-                optimize_caregiver.append((c,0))
-        if len(optimize_caregiver) > 1:
-            for c, number in optimize_caregiver:
-                for task in c.tasks:
-                    if task.customer == visit.customer  :
-                        number += 1
-            final_caregiver = max(optimize_caregiver, key=lambda x: x[1])[0]
-        else :
-            final_caregiver = optimize_caregiver[0][0]        
+                final_caregiver = c
+                break
+        #         optimize_caregiver.append((c,0))
+        # if len(optimize_caregiver) > 1:
+        #     for c, number in optimize_caregiver:
+        #         for task in c.tasks:
+        #             if task.customer == visit.customer  :
+        #                 number += 1
+        #     final_caregiver = max(optimize_caregiver, key=lambda x: x[1])[0]
+        # else :
+        #     final_caregiver = optimize_caregiver[0][0]        
         final_caregiver.tasks.append(visit)
         final_caregiver.hours += (visit.end - visit.start).total_seconds() / 3600.0
         solution.append(Assignment(caregiver_id=final_caregiver.id, visit_id=visit.id))
